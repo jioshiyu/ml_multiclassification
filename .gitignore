@@ -1,0 +1,18 @@
+# 环境/缓存
+.venv/
+venv/
+__pycache__/
+*.pyc
+.idea/
+.pytest_cache/
+
+# 原始数据与大型产物（公开版不含）
+data/raw/
+outputs/checkpoints/
+*.pth
+*.pt
+dist/
+
+# 编辑/预览临时文件
+~$*
+*.swp
